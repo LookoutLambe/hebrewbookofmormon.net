@@ -1,0 +1,3 @@
+# hebrewbookofmormon.net forwards every page to scripturesinhebrew.com
+User-agent: *
+Allow: /
